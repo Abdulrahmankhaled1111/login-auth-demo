@@ -1,0 +1,18 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:demo;DB_CLOSE_DELAY=-1
+    driverClassName: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+
+app:
+  name: "Demo Application"
+  secret: "cd3d1caf-a7b1-4f99-a724-60c59a37c2ba"
+  jwt:
+    # for demo only; use env var / vault in real systems
+    secret: "036780dd-c45b-4a74-9923-852f9f8ac588"
+    expires-seconds: 3600 # 1 hour for demo and manual testing only
